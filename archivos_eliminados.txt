@@ -1,0 +1,13 @@
+﻿Assets/Scripts/Nivel3.meta
+Assets/Scripts/Nivel3/AnimadorSprites.cs
+Assets/Scripts/Nivel3/AnimadorSprites.cs.meta
+Assets/Scripts/Nivel3/CamaraNivel3.cs
+Assets/Scripts/Nivel3/CamaraNivel3.cs.meta
+Assets/Scripts/Nivel3/CheckpointNivel3.cs
+Assets/Scripts/Nivel3/CheckpointNivel3.cs.meta
+Assets/Scripts/Nivel3/DerivaNeblina.cs
+Assets/Scripts/Nivel3/DerivaNeblina.cs.meta
+Assets/Scripts/Nivel3/ParpadeoFuego.cs
+Assets/Scripts/Nivel3/ParpadeoFuego.cs.meta
+Assets/Scripts/Nivel3/PlataformaMovilNivel3.cs
+Assets/Scripts/Nivel3/PlataformaMovilNivel3.cs.meta
