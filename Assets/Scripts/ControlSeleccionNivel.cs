@@ -37,13 +37,13 @@ public class ControlSeleccionNivel : MonoBehaviour
     public void AbrirNivel3()
     {
         AudioManager.Clic();
-        SceneManager.LoadScene("Nivel 3");
+        SceneManager.LoadScene("Nostalgia");
     }
 
     public void AbrirNivel4()
     {
         AudioManager.Clic();
-        SceneManager.LoadScene("Nivel 4");
+        SceneManager.LoadScene("Mecanismos");
     }
 
     public void AbrirNivel5()
