@@ -113,10 +113,28 @@ public class AjustesController : MonoBehaviour
             resoluciones.Add(new Vector2Int(resolucion.width, resolucion.height));
         }
 
-        resoluciones.Sort((a, b) => a.x != b.x ? a.x.CompareTo(b.x) : a.y.CompareTo(b.y));
+        if (resoluciones.Count < 2)
+        {
+            Vector2Int[] comunes =
+            {
+                new Vector2Int(1280, 720),
+                new Vector2Int(1600, 900),
+                new Vector2Int(1920, 1080),
+                new Vector2Int(2560, 1440)
+            };
 
-        if (resoluciones.Count == 0)
-            resoluciones.Add(new Vector2Int(Screen.width, Screen.height));
+            foreach (Vector2Int comun in comunes)
+            {
+                if (!resoluciones.Contains(comun))
+                    resoluciones.Add(comun);
+            }
+        }
+
+        Vector2Int actual = new Vector2Int(Screen.width, Screen.height);
+        if (actual.x >= 800 && actual.y >= 480 && !resoluciones.Contains(actual))
+            resoluciones.Add(actual);
+
+        resoluciones.Sort((a, b) => a.x != b.x ? a.x.CompareTo(b.x) : a.y.CompareTo(b.y));
     }
 
     private int IndiceInicialResolucion()
@@ -153,7 +171,7 @@ public class AjustesController : MonoBehaviour
             return;
 
         Vector2Int resolucion = resoluciones[resolucionIndice];
-        resolucionTexto.text = resolucion.x + " x " + resolucion.y;
+        resolucionTexto.text = resolucion.x + " × " + resolucion.y;
     }
 
     public void Volver()
