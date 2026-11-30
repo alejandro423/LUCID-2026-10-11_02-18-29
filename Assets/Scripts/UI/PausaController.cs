@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -67,6 +68,9 @@ public class PausaController : MonoBehaviour
         AudioListener.pause = true;
         Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
+
+        if (EventSystem.current != null && botonReanudar != null)
+            EventSystem.current.SetSelectedGameObject(botonReanudar.gameObject);
     }
 
     public void Reanudar()
@@ -78,6 +82,9 @@ public class PausaController : MonoBehaviour
 
         if (panel != null)
             panel.SetActive(false);
+
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
 
         Time.timeScale = 1f;
         AudioListener.pause = false;
