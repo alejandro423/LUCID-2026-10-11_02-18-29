@@ -1,12 +1,23 @@
-
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class ControlSeleccionNivel : MonoBehaviour
 {
+    private bool volviendo;
+
+    private void Update()
+    {
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+            VolverAlMenu();
+    }
 
     public void VolverAlMenu()
     {
+        if (volviendo)
+            return;
+
+        volviendo = true;
         AudioManager.Clic();
         SceneManager.LoadScene("Menu");
     }
@@ -27,5 +38,17 @@ public class ControlSeleccionNivel : MonoBehaviour
     {
         AudioManager.Clic();
         SceneManager.LoadScene("Nivel 3");
+    }
+
+    public void AbrirNivel4()
+    {
+        AudioManager.Clic();
+        SceneManager.LoadScene("Nivel 4");
+    }
+
+    public void AbrirNivel5()
+    {
+        AudioManager.Clic();
+        SceneManager.LoadScene("Nivel 5");
     }
 }

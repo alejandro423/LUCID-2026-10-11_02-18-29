@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -5,7 +6,7 @@ using UnityEngine.UI;
 public class GameOverController : MonoBehaviour
 {
     [Header("Referencias")]
-    [SerializeField] private Text textoNivel;
+    [SerializeField] private TMP_Text textoNivel;
     [SerializeField] private Button botonReintentar;
     [SerializeField] private Button botonSeleccion;
     [SerializeField] private Button botonMenu;
