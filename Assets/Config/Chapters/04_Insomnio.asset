@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f317bafaa29a5a418186a003bd49edf, type: 3}
+  m_Name: 04_Insomnio
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDefinition
+  id: insomnio
+  numero: 4
+  titulo: Insomnio
+  subtitulo: La noche que no termina
+  descripcion: Ojos en la pared. El cuerpo que no responde.
+  escena: Insomnio
+  motivo: 1
+  color: {r: 0.2, g: 0.22, b: 0.42, a: 1}
+  colorAcento: {r: 0.65, g: 0.9, b: 0.8, a: 1}
+  desbloqueadoAlInicio: 0
+  siguiente: {fileID: 11400000, guid: 2e5b009638db19798ad9adc590f9340d, type: 2}
+  textoIntro: La noche no termina. Hay ojos en las paredes, pero no se mueven. Creo
+    que soy yo el que no puede moverse.
+  textoOutro: "Amanece, aunque no haya sol. Algo en m\xED se rinde."
+  historiaIntro: {fileID: 11400000, guid: 9008b2695106b773497254b12155294e, type: 2}
+  historiaOutro: {fileID: 11400000, guid: 2afbe4fa23720e3ff86fad79cfcdf423, type: 2}
+  historia: {fileID: 0}
+  pista: "\u2190 \u2192 MOVER     S SALTAR     A DASH     \xB7     NO MIRES ATR\xC1S"
+  decoracion: 1
+  cantidadDecor: 28
+  intensidadDecor: 0.11
+  intensidadTinte: 0.035
+  motivoGrande: 1

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f317bafaa29a5a418186a003bd49edf, type: 3}
+  m_Name: 04_ElOjo
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDefinition
+  id: el-ojo
+  numero: 6
+  titulo: El Ojo
+  subtitulo: "La decisi\xF3n"
+  descripcion: "El final. Dos puertas. Una decisi\xF3n."
+  escena: Nivel 5
+  motivo: 3
+  color: {r: 0.78, g: 0.35, b: 0.43, a: 1}
+  colorAcento: {r: 0.56, g: 0.35, b: 0.78, a: 1}
+  desbloqueadoAlInicio: 0
+  siguiente: {fileID: 0}
+  textoIntro: El ojo no parpadea. No me juzga. Solo espera. Siempre supe que al final
+    iba a tener que mirarlo de frente.
+  textoOutro: "El sue\xF1o se abri\xF3 en dos. De un lado, la cama. Del otro, la
+    nada que conoc\xEDa. Por primera vez, eleg\xED."
+  historiaIntro: {fileID: 11400000, guid: 89b9ad6266a2853ba8877f4f6110d8a0, type: 2}
+  historiaOutro: {fileID: 11400000, guid: fe68ea5d42239a3ff9b93a10d8418365, type: 2}
+  historia: {fileID: 0}
+  pista: 
+  decoracion: 1
+  cantidadDecor: 18
+  intensidadDecor: 0.07
+  intensidadTinte: 0.008
+  motivoGrande: 1

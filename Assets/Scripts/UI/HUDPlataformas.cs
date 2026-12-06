@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class HUDPlataformas : MonoBehaviour
 {
@@ -24,6 +25,22 @@ public class HUDPlataformas : MonoBehaviour
 
     private void Start()
     {
+        GameConfig config = GameFlow.Instancia != null
+            ? GameFlow.Instancia.Config
+            : Resources.Load<GameConfig>("Config/GameConfig");
+
+        ChapterDefinition capitulo = config != null
+            ? config.CapituloPorEscena(SceneManager.GetActiveScene().name)
+            : null;
+
+        if (capitulo != null)
+        {
+            nombreNivel = capitulo.titulo;
+
+            if (!string.IsNullOrEmpty(capitulo.pista))
+                textoPista = capitulo.pista;
+        }
+
         if (titulo != null)
         {
             titulo.text = nombreNivel;

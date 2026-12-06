@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8892f10cd426b945cbab71363242133b, type: 3}
+  m_Name: nostalgia_Intro
+  m_EditorClassIdentifier: Assembly-CSharp::StorySequence
+  beats:
+  - hablante: 
+    texto: "Ac\xE1 todo tiene el color de lo que ya pas\xF3. Si me quedo quieto,
+      las cosas se borran. Si me muevo, vuelven. Quiz\xE1s por eso no quiero parar."
+    pausa: 3
+    esperarInput: 1
+    sonido: {fileID: 0}
+  - hablante: 
+    texto: "No te quedes ac\xE1."
+    pausa: 3
+    esperarInput: 1
+    sonido: {fileID: 0}

@@ -91,6 +91,12 @@ public class ObjetoMortal : MonoBehaviour
         // Si se acabaron las vidas, ir a GameOver.
         if (gameOver)
         {
+            if (GameFlow.Instancia != null)
+            {
+                GameFlow.Instancia.IrAGameOver();
+                yield break;
+            }
+
             PlayerPrefs.SetString(
                 "ultimoNivel",
                 SceneManager.GetActiveScene().name
