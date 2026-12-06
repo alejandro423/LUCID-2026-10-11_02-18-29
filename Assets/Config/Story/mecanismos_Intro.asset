@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8892f10cd426b945cbab71363242133b, type: 3}
+  m_Name: mecanismos_Intro
+  m_EditorClassIdentifier: Assembly-CSharp::StorySequence
+  beats:
+  - hablante: 
+    texto: "La m\xE1quina hace ruido para que no escuche el silencio. Si apago los
+      engranajes, tengo que quedarme con lo que hay abajo."
+    pausa: 3
+    esperarInput: 1
+    sonido: {fileID: 0}
+  - hablante: 
+    texto: "La m\xE1quina puede parar."
+    pausa: 3
+    esperarInput: 1
+    sonido: {fileID: 0}

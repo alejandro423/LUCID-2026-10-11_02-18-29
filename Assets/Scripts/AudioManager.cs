@@ -22,6 +22,7 @@ public class AudioManager : MonoBehaviour
     private AudioSource fuenteMusica;
     private AudioSource fuenteEfectos;
     private AudioClip musicaObjetivo;
+    private AudioListener listenerPropio;
     private readonly Dictionary<string, AudioClip> sonidos = new Dictionary<string, AudioClip>();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -55,10 +56,13 @@ public class AudioManager : MonoBehaviour
         fuenteEfectos.playOnAwake = false;
         fuenteEfectos.spatialBlend = 0f;
 
+        listenerPropio = gameObject.AddComponent<AudioListener>();
+
         GenerarSonidos();
 
         SceneManager.sceneLoaded += AlCargarEscena;
         AplicarEscena(SceneManager.GetActiveScene().name);
+        ActualizarListener();
     }
 
     private void OnDestroy()
@@ -70,6 +74,27 @@ public class AudioManager : MonoBehaviour
     private void AlCargarEscena(Scene escena, LoadSceneMode modo)
     {
         AplicarEscena(escena.name);
+        ActualizarListener();
+    }
+
+    private void ActualizarListener()
+    {
+        if (listenerPropio == null)
+            return;
+
+        AudioListener[] listeners = FindObjectsByType<AudioListener>(FindObjectsSortMode.None);
+        bool hayExterno = false;
+
+        foreach (AudioListener listener in listeners)
+        {
+            if (listener != null && listener != listenerPropio && listener.enabled)
+            {
+                hayExterno = true;
+                break;
+            }
+        }
+
+        listenerPropio.enabled = !hayExterno;
     }
 
     // ------------------------------------------------------------
@@ -92,7 +117,7 @@ public class AudioManager : MonoBehaviour
                 break;
 
             // SampleScene (nivel 1) ya tiene su objeto MusicaFondo.
-            // JSAB (nivel 2) usa su propio BeatMusic sincronizado.
+            // El resto de los niveles maneja su propia música.
             default:
                 musicaObjetivo = null;
                 break;

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d69e38fb5f3f2d12786de4518458d72a, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  titulo: LUCID
+  subtitulo: "un sue\xF1o que no quer\xE9s dejar"
+  version: v1.0
+  estudio: "LUCID \xB7 2026"
+  avisoContenido: "Este juego trata sobre depresi\xF3n, aislamiento y la dificultad
+    de despertar. No muestra autolesiones. Si necesit\xE1s ayuda, habl\xE1 con alguien
+    de confianza."
+  textoContinuar: Continuar
+  textoNuevaPartida: Nueva partida
+  textoCapitulos: "Cap\xEDtulos"
+  textoAjustes: Ajustes
+  textoSalir: Salir
+  textoConfirmarNuevaPartida: "Ya hay una partida en curso. \xBFEmpezar de nuevo?"
+  tituloSeleccion: "Eleg\xED un cap\xEDtulo"
+  subtituloSeleccion: cada puerta es una parte de vos
+  tema: {fileID: 11400000, guid: 26082dfba831f422da568748f2cbac31, type: 2}
+  capitulos:
+  - {fileID: 11400000, guid: 59280484104232aaabe123444777ce5f, type: 2}
+  - {fileID: 11400000, guid: 41c0315b8eb59e12baf4f4f77f1cdbb8, type: 2}
+  - {fileID: 11400000, guid: 977dc530367b117cfbfaffa4c2b849d8, type: 2}
+  - {fileID: 11400000, guid: 147916707cc8923bfa54fa22e2fe8460, type: 2}
+  - {fileID: 11400000, guid: 2e5b009638db19798ad9adc590f9340d, type: 2}
+  - {fileID: 11400000, guid: c58acc2bd67b3a17e8b0aab3e77afb6f, type: 2}
+  escenaMenu: Menu
+  escenaSeleccion: SeleccionNivel
+  escenaAjustes: Ajustes
+  escenaGameOver: GameOver
+  escenaPrologo: 
+  escenaEpilogo: 

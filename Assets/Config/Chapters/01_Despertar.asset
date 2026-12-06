@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f317bafaa29a5a418186a003bd49edf, type: 3}
+  m_Name: 01_Despertar
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDefinition
+  id: despertar
+  numero: 1
+  titulo: Despertar
+  subtitulo: Falso despertar
+  descripcion: "Cre\xE9s que despertaste. El sue\xF1o te devuelve al principio."
+  escena: SampleScene
+  motivo: 0
+  color: {r: 0.91, g: 0.9, b: 0.88, a: 1}
+  colorAcento: {r: 0.5, g: 0.82, b: 0.88, a: 1}
+  desbloqueadoAlInicio: 1
+  siguiente: {fileID: 11400000, guid: 41c0315b8eb59e12baf4f4f77f1cdbb8, type: 2}
+  textoIntro: "Pens\xE9 que hab\xEDa despertado. La luz era blanca, el cuarto era
+    el m\xEDo, todo estaba en su lugar. Pero el silencio ten\xEDa algo raro, como
+    si el mundo estuviera esperando que hiciera algo."
+  textoOutro: "El pasillo volvi\xF3 al mismo lugar. La puerta de salida era otra
+    puerta cerrada. No estaba despierto."
+  historiaIntro: {fileID: 11400000, guid: b847e32486593357dabeb376b1def09c, type: 2}
+  historiaOutro: {fileID: 11400000, guid: 474d4b3a6707bb81ca0186ca5d200c3c, type: 2}
+  historia: {fileID: 0}
+  pista: 
+  decoracion: 1
+  cantidadDecor: 18
+  intensidadDecor: 0.07
+  intensidadTinte: 0.008
+  motivoGrande: 1

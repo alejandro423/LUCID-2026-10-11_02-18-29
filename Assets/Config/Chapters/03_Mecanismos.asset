@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f317bafaa29a5a418186a003bd49edf, type: 3}
+  m_Name: 03_Mecanismos
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDefinition
+  id: mecanismos
+  numero: 5
+  titulo: Mecanismos
+  subtitulo: La rutina
+  descripcion: "La rutina que mantiene el sue\xF1o en pie."
+  escena: Mecanismos
+  motivo: 2
+  color: {r: 0.79, g: 0.54, b: 0.37, a: 1}
+  colorAcento: {r: 0.88, g: 0.69, b: 0.5, a: 1}
+  desbloqueadoAlInicio: 0
+  siguiente: {fileID: 11400000, guid: c58acc2bd67b3a17e8b0aab3e77afb6f, type: 2}
+  textoIntro: "La m\xE1quina hace ruido para que no escuche el silencio. Si apago
+    los engranajes, tengo que quedarme con lo que hay abajo."
+  textoOutro: "Todo qued\xF3 quieto. No doli\xF3. Solo se sinti\xF3 vac\xEDo."
+  historiaIntro: {fileID: 11400000, guid: 82229f1628dd2a2db991c33586ef12d9, type: 2}
+  historiaOutro: {fileID: 11400000, guid: d6b8230c757076167a7ccf64ccf761c2, type: 2}
+  historia: {fileID: 0}
+  pista: 
+  decoracion: 1
+  cantidadDecor: 18
+  intensidadDecor: 0.07
+  intensidadTinte: 0.008
+  motivoGrande: 1

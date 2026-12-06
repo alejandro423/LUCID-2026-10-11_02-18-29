@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f317bafaa29a5a418186a003bd49edf, type: 3}
+  m_Name: 02_Pulso
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDefinition
+  id: pulso
+  numero: 2
+  titulo: Pulso
+  subtitulo: El cuerpo insiste
+  descripcion: "El coraz\xF3n marca el ritmo. El resto es silencio."
+  escena: Pulso
+  motivo: 6
+  color: {r: 0.72, g: 0.25, b: 0.33, a: 1}
+  colorAcento: {r: 0.95, g: 0.82, b: 0.72, a: 1}
+  desbloqueadoAlInicio: 0
+  siguiente: {fileID: 11400000, guid: 977dc530367b117cfbfaffa4c2b849d8, type: 2}
+  textoIntro: "El coraz\xF3n vuelve a latir. No s\xE9 si es un buen s\xEDntoma o
+    solo el cuerpo resisti\xE9ndose a parar."
+  textoOutro: "El pulso se calm\xF3. Por un momento, el silencio dej\xF3 de dar miedo."
+  historiaIntro: {fileID: 11400000, guid: b3ec1c1d41030e6f2bf7e317f4256d74, type: 2}
+  historiaOutro: {fileID: 11400000, guid: 79daead7be50a7672a7fd9771159564b, type: 2}
+  historia: {fileID: 0}
+  pista: "\u2190 \u2192 MOVER     S SALTAR     A DASH     \xB7     SEGU\xCD EL PULSO"
+  decoracion: 1
+  cantidadDecor: 24
+  intensidadDecor: 0.1
+  intensidadTinte: 0.03
+  motivoGrande: 1
